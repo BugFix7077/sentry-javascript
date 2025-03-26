@@ -102,7 +102,7 @@
     "@types/node": "^14.18.0"
   },
   "optionalDependencies": {
-    "opentelemetry-instrumentation-fetch-node": "1.2.0"
+    "opentelemetry-instrumentation-fetch-node": "1.2.3"
   },
   "scripts": {
     "build": "run-p build:transpile build:types",
