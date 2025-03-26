@@ -481,7 +481,7 @@ jobs:
       - name: Run tests
         run: yarn test-ci-browser
       - name: Compute test coverage
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
@@ -569,7 +569,7 @@ jobs:
           NODE_VERSION: ${{ matrix.node }}
         run: yarn test-ci-node
       - name: Compute test coverage
-        uses: codecov/codecov-action@v4
+        uses: codecov/codecov-action@v5
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
