@@ -92,7 +92,7 @@
     "@opentelemetry/resources": "^1.25.0",
     "@opentelemetry/sdk-trace-base": "^1.25.0",
     "@opentelemetry/semantic-conventions": "^1.25.0",
-    "@prisma/instrumentation": "5.15.0",
+    "@prisma/instrumentation": "6.16.2",
     "@sentry/core": "8.9.2",
     "@sentry/opentelemetry": "8.9.2",
     "@sentry/types": "8.9.2",
